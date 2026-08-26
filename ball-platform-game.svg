@@ -1,0 +1,109 @@
+<svg width="700" height="320" viewBox="0 0 700 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a0000"/>
+      <stop offset="60%" stop-color="#2b0000"/>
+      <stop offset="100%" stop-color="#0d0000"/>
+    </linearGradient>
+
+    <radialGradient id="ballGrad" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#FFD1B3"/>
+      <stop offset="25%" stop-color="#FF7A59"/>
+      <stop offset="55%" stop-color="#FF3131"/>
+      <stop offset="80%" stop-color="#C1121F"/>
+      <stop offset="100%" stop-color="#6A040F"/>
+    </radialGradient>
+
+    <linearGradient id="platGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6A040F"/>
+      <stop offset="25%" stop-color="#C1121F"/>
+      <stop offset="50%" stop-color="#FF4D4D"/>
+      <stop offset="75%" stop-color="#C1121F"/>
+      <stop offset="100%" stop-color="#6A040F"/>
+    </linearGradient>
+
+    <linearGradient id="poleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B0000"/>
+      <stop offset="100%" stop-color="#FF3131"/>
+    </linearGradient>
+
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF4D4D" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FF4D4D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="0" width="700" height="320" fill="url(#bgGrad)"/>
+
+  <!-- decorative stars -->
+  <g fill="#FF9E7A" opacity="0.55">
+    <circle cx="60" cy="40" r="2.2">
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="620" cy="55" r="2.6">
+      <animate attributeName="opacity" values="0.9;0.2;0.9" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="150" cy="90" r="1.8">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="540" cy="30" r="2">
+      <animate attributeName="opacity" values="0.9;0.3;0.9" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="380" cy="14" r="1.6">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- title -->
+  <text x="350" y="28" text-anchor="middle" font-family="Poppins, Verdana, sans-serif" font-size="24" font-weight="700" fill="#FF6B6B">
+    Code. Build. Bounce. Repeat.
+  </text>
+
+  <!-- pole holding the platform -->
+  <rect x="345" y="255" width="10" height="45" rx="3" fill="url(#poleGrad)"/>
+
+  <!-- shadow beneath the ball -->
+  <ellipse cx="350" cy="252" rx="10" ry="6" fill="#000000" opacity="0.15">
+    <animate attributeName="rx"
+      values="10;38;16;38;22;38;27;38;30;38;32;38"
+      keyTimes="0;0.15;0.25;0.35;0.43;0.50;0.57;0.63;0.69;0.75;0.85;1"
+      calcMode="spline"
+      keySplines="0.55 0 1 0.45;0 0.55 0.45 1;0.55 0 1 0.45;0 0.55 0.45 1;0.55 0 1 0.45;0 0.55 0.45 1;0.55 0 1 0.45;0 0.55 0.45 1;0.55 0 1 0.45;0 0.55 0.45 1;0.55 0 1 0.45"
+      dur="3.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity"
+      values="0.1;0.45;0.18;0.45;0.24;0.45;0.3;0.45;0.35;0.45;0.4;0.45"
+      keyTimes="0;0.15;0.25;0.35;0.43;0.50;0.57;0.63;0.69;0.75;0.85;1"
+      dur="3.2s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- glow behind the ball -->
+  <circle cx="350" cy="224" r="55" fill="url(#glow)">
+    <animate attributeName="cy"
+      values="70;224;130;224;165;224;190;224;205;224;215;224"
+      keyTimes="0;0.15;0.25;0.35;0.43;0.50;0.57;0.63;0.69;0.75;0.85;1"
+      calcMode="spline"
+      keySplines="0.55 0 1 0.45;0 0.55 0.45 1;0.55 0 1 0.45;0 0.55 0.45 1;0.55 0 1 0.45;0 0.55 0.45 1;0.55 0 1 0.45;0 0.55 0.45 1;0.55 0 1 0.45;0 0.55 0.45 1;0.55 0 1 0.45"
+      dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- the bouncing ball -->
+  <circle cx="350" cy="70" r="24" fill="url(#ballGrad)" stroke="#FFB3A3" stroke-width="1">
+    <animate attributeName="cy"
+      values="70;224;130;224;165;224;190;224;205;224;215;224"
+      keyTimes="0;0.15;0.25;0.35;0.43;0.50;0.57;0.63;0.69;0.75;0.85;1"
+      calcMode="spline"
+      keySplines="0.55 0 1 0.45;0 0.55 0.45 1;0.55 0 1 0.45;0 0.55 0.45 1;0.55 0 1 0.45;0 0.55 0.45 1;0.55 0 1 0.45;0 0.55 0.45 1;0.55 0 1 0.45;0 0.55 0.45 1;0.55 0 1 0.45"
+      dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- the platform -->
+  <rect x="255" y="248" width="190" height="16" rx="8" fill="url(#platGrad)" stroke="#FF9E7A" stroke-width="1"/>
+  <rect x="255" y="248" width="190" height="5" rx="2.5" fill="#FFD1B3" opacity="0.5"/>
+
+  <!-- base -->
+  <ellipse cx="350" cy="303" rx="90" ry="9" fill="#8B0000" opacity="0.35"/>
+
+  <text x="350" y="312" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12" fill="#FF9E7A" opacity="0.8">
+    ⚡ Just for fun ⚡
+  </text>
+</svg>
