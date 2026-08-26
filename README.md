@@ -52,23 +52,71 @@
 
 ---
 
-## 🛠 Languages and Tools
+## 🛠️ Languages & Tools
 
-<p align="left">
-<img src="https://img.shields.io/badge/Java-8B0000?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring%20Boot-C1121F?style=for-the-badge&logo=springboot&logoColor=white" />
-<img src="https://img.shields.io/badge/React-780000?style=for-the-badge&logo=react&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-9D0208?style=for-the-badge&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-D00000?style=for-the-badge&logo=javascript&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E85D04?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-DC2F02?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/Bootstrap-6A040F?style=for-the-badge&logo=bootstrap&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind%20CSS-FF4D4D?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-9D0208?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-C1121F?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-8B0000?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-780000?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-</p>
+<div align="center">
+
+### 💻 Programming Languages
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="55" height="55" alt="Java"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="55" height="55" alt="JavaScript"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="55" height="55" alt="C++"/>
+
+<br/><br/>
+
+### 🎨 Frontend Development
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="55" height="55" alt="HTML5"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="55" height="55" alt="CSS3"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="55" height="55" alt="React"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="55" height="55" alt="Bootstrap"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="55" height="55" alt="Tailwind CSS"/>
+
+<br/><br/>
+
+### ⚙️ Backend Development
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="55" height="55" alt="Spring Boot"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="55" height="55" alt="Node.js"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="55" height="55" alt="PHP"/>
+
+<br/><br/>
+
+### 🗄️ Databases
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="55" height="55" alt="MySQL"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="55" height="55" alt="MongoDB"/>
+
+<br/><br/>
+
+### 🧰 Developer Tools
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="55" height="55" alt="Git"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/github/ffffff" width="55" height="55" alt="GitHub"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="55" height="55" alt="VS Code"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="55" height="55" alt="Postman"/>
+
+<br/><br/>
+
+### ☁️ Cloud & DevOps
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="55" height="55" alt="Docker"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="70" height="55" alt="AWS"/>
+
+</div>
 
 ---
 
@@ -76,26 +124,196 @@
 
 <div align="center">
 
-| 🔥 Project | 💡 Description |
-|:---|:---|
-| 🤖 **AI Student Examination Surveillance System** | AI-powered proctoring system for exam integrity |
-| 🍽 **Restaurant Website** | Responsive, interactive React-based site |
-| 🌐 **Portfolio Website** | Personal developer portfolio |
-| 📰 **News Application** | Real-time news aggregator app |
-| 📝 **Notes Application** | Full-stack note-taking application |
+### 🤖 AI Student Examination Surveillance System
+
+> 🛡️ An AI-powered smart proctoring system designed to improve exam integrity and detect suspicious activities.
+
+<p>
+<img src="https://img.shields.io/badge/AI-Powered-8A2BE2?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Computer-Vision-0078D4?style=for-the-badge&logo=opencv&logoColor=white"/>
+<img src="https://img.shields.io/badge/Smart-Surveillance-FF6B35?style=for-the-badge&logo=cctv&logoColor=white"/>
+</p>
+
+<a href="https://github.com/ParthWadile/Agesight-An-AI-student-exam-survellience-system">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+---
+
+### 🍽️ King Maharaja — Restaurant Website
+
+> 🍴 A modern and responsive restaurant website with interactive sections, gallery, events, and smooth navigation.
+
+<p>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
+</p>
+
+<a href="https://github.com/ParthWadile">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+---
+
+### 🌐 Personal Portfolio Website
+
+> 💻 A personal developer portfolio showcasing my projects, technical skills, experience, and professional journey.
+
+<p>
+<img src="https://img.shields.io/badge/Portfolio-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/Responsive-00A4EF?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/Web_Development-FF6B35?style=for-the-badge&logo=html5&logoColor=white"/>
+</p>
+
+<a href="https://github.com/ParthWadile">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+---
+
+### 📰 News Application
+
+> ⚡ A real-time news application designed to display the latest news through a clean and responsive interface.
+
+<p>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/API-00BCF2?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Real_Time-News-E81123?style=for-the-badge&logo=rss&logoColor=white"/>
+</p>
+
+<a href="https://github.com/ParthWadile">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+---
+
+### 📝 Notes Application
+
+> 📚 A full-stack note-taking application focused on organizing, managing, and accessing notes efficiently.
+
+<p>
+<img src="https://img.shields.io/badge/Full_Stack-0078D4?style=for-the-badge&logo=stackblitz&logoColor=white"/>
+<img src="https://img.shields.io/badge/CRUD-107C10?style=for-the-badge&logo=databricks&logoColor=white"/>
+<img src="https://img.shields.io/badge/Productivity-FFB900?style=for-the-badge&logo=notion&logoColor=black"/>
+</p>
+
+<a href="https://github.com/ParthWadile">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## 💼 Experience
+<!-- ==================== EXPERIENCE ==================== -->
+
+## 💼 Professional Experience
 
 <div align="center">
 
-| 🏢 Company | 🎯 Role |
-|:---|:---|
-| **Sumago Infotech Pvt. Ltd.** | Full Stack Developer Intern |
-| **NETLEAP IT Training & Solution** | Web Development Intern |
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF512F,50:DD2476,100:7F00FF&height=5"/>
+
+<br/>
+
+### 🚀 My Professional Journey
+
+<sub>Learning • Building • Growing</sub>
+
+</div>
+
+<br/>
+
+<table>
+<tr>
+<td width="18%" align="center">
+
+# 🌐
+
+### 2024
+
+</td>
+
+<td width="82%">
+
+## NETLEAP IT Training & Solutions
+
+### 👨‍💻 Web Development Intern
+
+📍 Nashik, Maharashtra &nbsp; • &nbsp; 📅 March 2024 – June 2024
+
+> My first professional experience in web development, where I gained hands-on experience building dynamic and responsive web applications.
+
+🔹 Developed websites using **HTML, CSS, JavaScript & PHP**  
+🔹 Worked on responsive user interfaces and dynamic functionality  
+🔹 Learned real-world development workflows and project delivery  
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+### │
+### ▼
+### 🚀 Growing Through Experience
+### │
+### ▼
+
+</div>
+
+<table>
+<tr>
+<td width="18%" align="center">
+
+# 💻
+
+### 2025–26
+
+</td>
+
+<td width="82%">
+
+## Sumago Infotech Pvt. Ltd.
+
+### 🚀 Full Stack Developer Intern
+
+📍 Nashik, Maharashtra &nbsp; • &nbsp; 📅 August 2025 – February 2026
+
+> Strengthened my development skills by contributing to real-world projects and collaborating within an active development environment.
+
+🔹 Built frontend components using **React, JavaScript, HTML & CSS**  
+🔹 Improved UI responsiveness and overall code structure  
+🔹 Used **Git** for version control and team collaboration  
+🔹 Worked with senior developers and participated in project workflows  
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0078D4,50:00BCF2,100:107C10&height=5"/>
+
+<br/>
+
+### 🎯 Where I'm Heading Next
+
+# ☕ Java Full Stack Developer
+
+> **Building scalable applications • Learning continuously • Creating real-world solutions**
+
+<img src="https://img.shields.io/badge/Next_Chapter-Java_Full_Stack_Developer-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 
 </div>
 
@@ -103,14 +321,36 @@
 
 ## 📚 Currently Learning
 
-<p align="left">
-<img src="https://img.shields.io/badge/Java%20Full%20Stack-6A040F?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Spring%20Boot-9D0208?style=for-the-badge" />
-<img src="https://img.shields.io/badge/System%20Design-D00000?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Docker-DC2F02?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS-E85D04?style=for-the-badge&logo=amazonaws&logoColor=white" />
-<img src="https://img.shields.io/badge/DevOps-FF7A00?style=for-the-badge" />
-</p>
+<div align="center">
+
+### 🚀 Technologies I'm Exploring
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="55" height="55" alt="Java Full Stack"/>
+&nbsp;&nbsp;&nbsp;
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="55" height="55" alt="Spring Boot"/>
+&nbsp;&nbsp;&nbsp;
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="55" height="55" alt="Docker"/>
+&nbsp;&nbsp;&nbsp;
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="70" height="55" alt="AWS"/>
+
+<br/><br/>
+
+### 🧠 Concepts & Engineering
+
+<img src="https://img.shields.io/badge/System_Design-6A040F?style=for-the-badge&logo=diagramsdotnet&logoColor=white" />
+
+&nbsp;&nbsp;
+
+<img src="https://img.shields.io/badge/DevOps-0078D4?style=for-the-badge&logo=azuredevops&logoColor=white" />
+
+&nbsp;&nbsp;
+
+<img src="https://img.shields.io/badge/Java_Full_Stack-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+
+</div>
 
 ---
 
