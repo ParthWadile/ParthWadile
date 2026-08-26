@@ -38,18 +38,21 @@
 
 ## 🌐 Connect With Me
 
-<p align="left">
-<a href="https://www.linkedin.com/in/parth-wadile-188829332/" target="blank">
+<p align="center">
+
+<a href="https://www.linkedin.com/in/parth-wadile-188829332/" target="_blank">
   <img align="center" src="https://img.shields.io/badge/LinkedIn-C1121F?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://www.facebook.com/share/178busq7ye/" target="blank">
+
+<a href="https://www.facebook.com/share/178busq7ye/" target="_blank">
   <img align="center" src="https://img.shields.io/badge/Facebook-8B0000?style=for-the-badge&logo=facebook&logoColor=white" />
 </a>
-<a href="https://instagram.com/parth_wadile02" target="blank">
+
+<a href="https://instagram.com/parth_wadile02" target="_blank">
   <img align="center" src="https://img.shields.io/badge/Instagram-FF3131?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
-</p>
 
+</p>
 ---
 
 ## 🛠️ Languages & Tools
