@@ -1,263 +1,267 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,50:C1121F,100:FF4D4D&height=220&section=header&text=Parth%20Sanjay%20Wadile&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-
-# Hi 👋, I'm Parth Sanjay Wadile
-
-### 🚀 Full Stack Java Developer | AI Enthusiast | Computer Engineering Graduate
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=FF3131&center=true&vCenter=true&width=700&lines=Full+Stack+Java+Developer;React+Developer;AI+Project+Developer;Open+to+Work"/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=ParthWadile&color=e63946&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/ParthWadile?color=ff4d4d&style=for-the-badge&label=Followers&logo=github)
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A040F,25:C1121F,50:FF4D4D,75:FF7A59,100:FFB347&height=6&section=header"/>
-
-</div>
-
----
-
-## 🎨 My Dev Vibe
 
 <div align="center">
-<img src="tech stack my code.png" width="850" alt="Parth Wadile - Java Full Stack Developer"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142D4E,100:2563EB&height=190&section=header&text=Parth%20Sanjay%20Wadile&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Engineering%20Graduate&descSize=16&descAlignY=58"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=58A6FF&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Java+%7C+SQL+%7C+Software+Development;SDLC+%7C+Manual+Testing;Learning.+Building.+Growing." />
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parth-wadile-188829332/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ParthWadile)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/parth_wadile02)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/178busq7ye/)
+
+![Profile Views](https://komarev.com/ghpvc/?username=ParthWadile&color=2563EB&style=flat-square&label=Profile+Views)
+![Open to Work](https://img.shields.io/badge/Open%20to%20Work-238636?style=flat-square)
+
 </div>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 B.E. Computer Engineering Graduate
-- 💼 Looking for **Full Stack Java Developer** opportunities
-- 🤖 Building an **AI-Based Student Examination Surveillance System**
-- 🌱 Learning **Backend Development, Spring Boot, System Design & DevOps**
-- 🚀 Passionate about solving real-world problems
-- 📍 Pune, Maharashtra, India
+Computer Engineering graduate with internship experience in 
+Web Development and Full Stack Development. Passionate about 
+Java, SQL and building reliable software applications with 
+a focus on clean code, functionality and user experience.
+
+```java
+public class Developer {
+
+    String name = "Parth Sanjay Wadile";
+    String location = "Pune, Maharashtra, India";
+    String education = "B.E. Computer Engineering";
+    String role = "Aspiring Java Full Stack Developer";
+
+    String[] coreSkills = {
+        "Java", "SQL", "SDLC", "Manual Testing",
+        "Web Development", "Problem Solving"
+    };
+
+    boolean openToWork = true;
+}
+```
 
 ---
 
-## 🌐 Connect With Me
+## ⚡ Technical Arsenal
 
-<p align="center">
+<table>
+<tr>
+<td width="30%"><b>Programming</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=java,js,cpp&theme=dark"/>
+</td>
+</tr>
 
-<a href="https://www.linkedin.com/in/parth-wadile-188829332/" target="_blank">
-  <img align="center" src="https://img.shields.io/badge/LinkedIn-C1121F?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+<tr>
+<td><b>Frontend Development</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=html,css,react,bootstrap,tailwind&theme=dark"/>
+</td>
+</tr>
 
-<a href="https://www.facebook.com/share/178busq7ye/" target="_blank">
-  <img align="center" src="https://img.shields.io/badge/Facebook-8B0000?style=for-the-badge&logo=facebook&logoColor=white" />
-</a>
+<tr>
+<td><b>Backend Development</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,php&theme=dark"/>
+</td>
+</tr>
 
-<a href="https://instagram.com/parth_wadile02" target="_blank">
-  <img align="center" src="https://img.shields.io/badge/Instagram-FF3131?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
+<tr>
+<td><b>Database Management</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark"/>
+</td>
+</tr>
 
-</p>
+<tr>
+<td><b>Developer Tools</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"/>
+</td>
+</tr>
+
+<tr>
+<td><b>Cloud & DevOps</b><br/><sub>Currently Learning</sub></td>
+<td>
+<img src="https://skillicons.dev/icons?i=aws,docker&theme=dark"/>
+</td>
+</tr>
+</table>
+
+### Core Competencies
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**☕ Core Java**
+
+- Arrays & Strings
+- Object-Oriented Programming
+- Exception Handling
+- Collections Framework
+- Multithreading
+
+</td>
+<td width="50%" valign="top">
+
+**🗄️ SQL & Database**
+
+- DBMS & RDBMS
+- SQL Statements & Clauses
+- Joins & Subqueries
+- SQL Functions
+- Indexes & Views
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+**🛠️ Software Engineering**
+
+- Software Development Life Cycle
+- REST API Fundamentals
+- Object-Oriented Design
+- Version Control
+
+</td>
+<td width="50%" valign="top">
+
+**🧪 Software Testing**
+
+- Manual Testing
+- Testing Fundamentals
+
+</td>
+</tr>
+</table>
+
 ---
 
-## 🛠️ Languages & Tools
+## 💼 Professional Experience
 
-<div align="center">
+<table>
+<tr>
+<td width="20%" align="center">
 
-### 💻 Programming Languages
+**2025 — 2026**
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="55" height="55" alt="Java"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="55" height="55" alt="JavaScript"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="55" height="55" alt="C++"/>
+<img src="https://skillicons.dev/icons?i=react" width="45"/>
 
-<br/><br/>
+</td>
+<td width="80%">
 
-### 🎨 Frontend Development
+### Sumago Infotech Pvt. Ltd.
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="55" height="55" alt="HTML5"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="55" height="55" alt="CSS3"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="55" height="55" alt="React"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="55" height="55" alt="Bootstrap"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="55" height="55" alt="Tailwind CSS"/>
+**Full Stack Developer Intern**
 
-<br/><br/>
+`August 2025 – February 2026` · Nashik, India
 
-### ⚙️ Backend Development
+- Developed frontend components using React, JavaScript, HTML and CSS.
+- Improved application responsiveness and code structure.
+- Used Git for version control and team collaboration.
+- Collaborated with senior developers on real-world projects.
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="55" height="55" alt="Spring Boot"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="55" height="55" alt="Node.js"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="55" height="55" alt="PHP"/>
+</td>
+</tr>
 
-<br/><br/>
+<tr>
+<td align="center">
 
-### 🗄️ Databases
+**2024**
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="55" height="55" alt="MySQL"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="55" height="55" alt="MongoDB"/>
+<img src="https://skillicons.dev/icons?i=html" width="45"/>
 
-<br/><br/>
+</td>
+<td>
 
-### 🧰 Developer Tools
+### NETLEAP IT Training & Solutions
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="55" height="55" alt="Git"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/github/ffffff" width="55" height="55" alt="GitHub"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="55" height="55" alt="VS Code"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="55" height="55" alt="Postman"/>
+**Web Development Intern**
 
-<br/><br/>
+`March 2024 – June 2024` · Nashik, India
 
-### ☁️ Cloud & DevOps
+- Developed responsive websites using HTML, CSS, JavaScript and PHP.
+- Implemented interactive interfaces and dynamic functionality.
+- Gained practical experience in software development workflows.
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="55" height="55" alt="Docker"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="70" height="55" alt="AWS"/>
-
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-### 🤖 AI Student Examination Surveillance System
-
-> 🛡️ An AI-powered smart proctoring system designed to improve exam integrity and detect suspicious activities.
-
-<p>
-<img src="https://img.shields.io/badge/AI-Powered-8A2BE2?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Computer-Vision-0078D4?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/Smart-Surveillance-FF6B35?style=for-the-badge&logo=cctv&logoColor=white"/>
-</p>
-
-<a href="https://github.com/ParthWadile/Agesight-An-AI-student-exam-survellience-system">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
----
-
-### 🍽️ King Maharaja — Restaurant Website
-
-> 🍴 A modern and responsive restaurant website with interactive sections, gallery, events, and smooth navigation.
-
-<p>
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-</p>
-
-<a href="https://github.com/ParthWadile">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
----
-
-### 🌐 Personal Portfolio Website
-
-> 💻 A personal developer portfolio showcasing my projects, technical skills, experience, and professional journey.
-
-<p>
-<img src="https://img.shields.io/badge/Portfolio-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-<img src="https://img.shields.io/badge/Responsive-00A4EF?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/Web_Development-FF6B35?style=for-the-badge&logo=html5&logoColor=white"/>
-</p>
-
-<a href="https://github.com/ParthWadile">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
----
-
-### 📰 News Application
-
-> ⚡ A real-time news application designed to display the latest news through a clean and responsive interface.
-
-<p>
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/API-00BCF2?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Real_Time-News-E81123?style=for-the-badge&logo=rss&logoColor=white"/>
-</p>
-
-<a href="https://github.com/ParthWadile">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
----
-
-### 📝 Notes Application
-
-> 📚 A full-stack note-taking application focused on organizing, managing, and accessing notes efficiently.
-
-<p>
-<img src="https://img.shields.io/badge/Full_Stack-0078D4?style=for-the-badge&logo=stackblitz&logoColor=white"/>
-<img src="https://img.shields.io/badge/CRUD-107C10?style=for-the-badge&logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/Productivity-FFB900?style=for-the-badge&logo=notion&logoColor=black"/>
-</p>
-
-<a href="https://github.com/ParthWadile">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<!-- ==================== EXPERIENCE ==================== -->
-
-## 💼 Professional Experience
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF512F,50:DD2476,100:7F00FF&height=5"/>
-
-<br/>
-
-### 🚀 My Professional Journey
-
-<sub>Learning • Building • Growing</sub>
-
-</div>
-
-<br/>
-
 <table>
 <tr>
-<td width="18%" align="center">
+<td width="50%" valign="top">
 
-# 🌐
+### AI Student Examination Surveillance
 
-### 2024
+AI-powered smart proctoring system designed to improve examination integrity and detect suspicious activities.
+
+![AI](https://img.shields.io/badge/Artificial_Intelligence-2563EB?style=flat-square)
+![CV](https://img.shields.io/badge/Computer_Vision-334155?style=flat-square)
+
+[**View Repository ↗**](https://github.com/ParthWadile/Agesight-An-AI-student-exam-survellience-system)
 
 </td>
+<td width="50%" valign="top">
 
-<td width="82%">
+### King Maharaja
 
-## NETLEAP IT Training & Solutions
+Modern restaurant website featuring responsive layouts, interactive sections, galleries and smooth navigation.
 
-### 👨‍💻 Web Development Intern
+<img src="https://skillicons.dev/icons?i=react,js,bootstrap" height="30"/>
 
-📍 Nashik, Maharashtra &nbsp; • &nbsp; 📅 March 2024 – June 2024
+[**Explore Repositories ↗**](https://github.com/ParthWadile?tab=repositories)
 
-> My first professional experience in web development, where I gained hands-on experience building dynamic and responsive web applications.
+</td>
+</tr>
 
-🔹 Developed websites using **HTML, CSS, JavaScript & PHP**  
-🔹 Worked on responsive user interfaces and dynamic functionality  
-🔹 Learned real-world development workflows and project delivery  
+<tr>
+<td valign="top">
+
+### Personal Portfolio
+
+Professional portfolio showcasing technical skills, projects, experience and career journey.
+
+![Web](https://img.shields.io/badge/Web_Development-2563EB?style=flat-square)
+![Responsive](https://img.shields.io/badge/Responsive_Design-334155?style=flat-square)
+
+[**Explore Repositories ↗**](https://github.com/ParthWadile?tab=repositories)
+
+</td>
+<td valign="top">
+
+### News Application
+
+Responsive news application delivering real-time news through API integration.
+
+<img src="https://skillicons.dev/icons?i=react,js" height="30"/>
+
+[**Explore Repositories ↗**](https://github.com/ParthWadile?tab=repositories)
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+
+### Notes Application
+
+Full-stack note-taking application focused on creating, managing and organizing notes efficiently.
+
+![Full Stack](https://img.shields.io/badge/Full_Stack-2563EB?style=flat-square)
+![CRUD](https://img.shields.io/badge/CRUD_Operations-334155?style=flat-square)
+
+[**Explore Repositories ↗**](https://github.com/ParthWadile?tab=repositories)
 
 </td>
 </tr>
@@ -265,93 +269,39 @@
 
 <div align="center">
 
-### │
-### ▼
-### 🚀 Growing Through Experience
-### │
-### ▼
-
-</div>
-
-<table>
-<tr>
-<td width="18%" align="center">
-
-# 💻
-
-### 2025–26
-
-</td>
-
-<td width="82%">
-
-## Sumago Infotech Pvt. Ltd.
-
-### 🚀 Full Stack Developer Intern
-
-📍 Nashik, Maharashtra &nbsp; • &nbsp; 📅 August 2025 – February 2026
-
-> Strengthened my development skills by contributing to real-world projects and collaborating within an active development environment.
-
-🔹 Built frontend components using **React, JavaScript, HTML & CSS**  
-🔹 Improved UI responsiveness and overall code structure  
-🔹 Used **Git** for version control and team collaboration  
-🔹 Worked with senior developers and participated in project workflows  
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0078D4,50:00BCF2,100:107C10&height=5"/>
-
-<br/>
-
-### 🎯 Where I'm Heading Next
-
-# ☕ Java Full Stack Developer
-
-> **Building scalable applications • Learning continuously • Creating real-world solutions**
-
-<img src="https://img.shields.io/badge/Next_Chapter-Java_Full_Stack_Developer-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+[![Repositories](https://img.shields.io/badge/Explore_All_Repositories-1F6FEB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ParthWadile?tab=repositories)
 
 </div>
 
 ---
 
-## 📚 Currently Learning
+## 📊 GitHub Analytics
 
 <div align="center">
 
-### 🚀 Technologies I'm Exploring
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="55" height="55" alt="Java Full Stack"/>
-&nbsp;&nbsp;&nbsp;
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ParthWadile&theme=github-dark-blue&hide_border=true"/>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="55" height="55" alt="Spring Boot"/>
-&nbsp;&nbsp;&nbsp;
+<br/>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="55" height="55" alt="Docker"/>
-&nbsp;&nbsp;&nbsp;
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="70" height="55" alt="AWS"/>
+</div>
+
+---
+
+## 🎯 Current Focus
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,mysql,aws,docker&theme=dark"/>
 
 <br/><br/>
 
-### 🧠 Concepts & Engineering
-
-<img src="https://img.shields.io/badge/System_Design-6A040F?style=for-the-badge&logo=diagramsdotnet&logoColor=white" />
-
-&nbsp;&nbsp;
-
-<img src="https://img.shields.io/badge/DevOps-0078D4?style=for-the-badge&logo=azuredevops&logoColor=white" />
-
-&nbsp;&nbsp;
-
-<img src="https://img.shields.io/badge/Java_Full_Stack-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+![Advanced Java](https://img.shields.io/badge/Advanced_Java-142D4E?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-142D4E?style=flat-square)
+![REST API](https://img.shields.io/badge/REST_API-142D4E?style=flat-square)
+![System Design](https://img.shields.io/badge/System_Design-142D4E?style=flat-square)
+![DevOps](https://img.shields.io/badge/DevOps-142D4E?style=flat-square)
 
 </div>
 
@@ -359,8 +309,15 @@
 
 <div align="center">
 
-### ⭐ "Code. Learn. Build. Repeat."
+### Let's Build Something Meaningful.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4D4D,50:C1121F,100:8B0000&height=120&section=footer"/>
+Open to opportunities in Java Development, Full Stack 
+Development and Software Engineering.
+
+**Learn with purpose. Build with passion. Grow with consistency.**
+
+[![Connect](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parth-wadile-188829332/)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142D4E,100:2563EB&height=100&section=footer"/>
 
 </div>
