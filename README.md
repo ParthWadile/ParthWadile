@@ -1,9 +1,8 @@
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142D4E,100:2563EB&height=190&section=header&text=Parth%20Sanjay%20Wadile&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Engineering%20Graduate&descSize=16&descAlignY=58"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=58A6FF&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Java+%7C+SQL+%7C+Software+Development;SDLC+%7C+Manual+Testing;Learning.+Building.+Growing." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=58A6FF&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Java+%7C+SQL+%7C+Software+Development;SDLC+%7C+Manual+Testing;Learning.+Building.+Growing."/>
 
 <br/>
 
@@ -21,9 +20,9 @@
 
 ## 👨‍💻 About Me
 
-Computer Engineering graduate with internship experience in 
-Web Development and Full Stack Development. Passionate about 
-Java, SQL and building reliable software applications with 
+Computer Engineering graduate with internship experience in
+Web Development and Full Stack Development. Passionate about
+Java, SQL and building reliable software applications with
 a focus on clean code, functionality and user experience.
 
 ```java
@@ -279,11 +278,13 @@ Full-stack note-taking application focused on creating, managing and organizing 
 
 <div align="center">
 
+<a href="https://github.com/ParthWadile">
+  <img width="65%" src="https://streak-stats.demolab.com/?user=ParthWadile&theme=github-dark-blue&hide_border=true&background=0D1117&ring=2563EB&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Contribution Streak"/>
+</a>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ParthWadile&theme=github-dark-blue&hide_border=true"/>
+<br/><br/>
 
-<br/>
-
+[![GitHub Contributions](https://img.shields.io/badge/View_Contribution_Activity-1F6FEB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ParthWadile#contribution-graph)
 
 </div>
 
@@ -311,7 +312,7 @@ Full-stack note-taking application focused on creating, managing and organizing 
 
 ### Let's Build Something Meaningful.
 
-Open to opportunities in Java Development, Full Stack 
+Open to opportunities in Java Development, Full Stack
 Development and Software Engineering.
 
 **Learn with purpose. Build with passion. Grow with consistency.**
